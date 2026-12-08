@@ -17,6 +17,8 @@ export type Service = {
   id: string;
   title: string;
   image: string;
+  /** Photo description for screen readers and image search; empty if decorative. */
+  alt: string;
   summary: string;
   groups: { heading: string; items: string[] }[];
   note?: string;
@@ -27,6 +29,7 @@ export const services: Service[] = [
     id: 'surveillance',
     title: 'Surveillance',
     image: 'surveillance',
+    alt: 'Security camera mounted on a pole against a blue sky',
     summary:
       'Video surveillance deters both outside and inside theft, and it gives you clear evidence against false claims such as slip-and-fall incidents. We provide continuous, automated digital recording with images that never degrade.',
     groups: [
@@ -55,6 +58,7 @@ export const services: Service[] = [
     id: 'access-control',
     title: 'Access Control',
     image: 'access-control',
+    alt: 'Finger pressing a PDK access control reader on a glass door',
     summary:
       'Choose cards, codes, key fobs or biometrics. Our systems are built for organizations with many doors, many employees or high turnover, and we install them professionally and train your team to use them.',
     groups: [
@@ -76,6 +80,7 @@ export const services: Service[] = [
     id: 'video-monitoring',
     title: 'Video Monitoring',
     image: 'video-monitoring',
+    alt: 'Security operator watching live camera feeds on several monitors',
     summary:
       'Cameras deter theft, vandalism and unauthorized access, and recorded footage gives law enforcement real evidence. When paired with analytics and AI, monitoring enables real-time threat detection and response.',
     groups: [
@@ -97,6 +102,7 @@ export const services: Service[] = [
     id: 'security',
     title: 'Security',
     image: 'security',
+    alt: 'Person checking a home security camera feed on a tablet',
     summary:
       'We install intrusion, fire and life-safety systems with the latest equipment and capabilities, from glass-break sensors to real-time video on your phone, to protect your family, home or business.',
     groups: [
@@ -118,6 +124,7 @@ export const services: Service[] = [
     id: 'technology-networks',
     title: 'Technology & Networks',
     image: 'networks',
+    alt: '',
     summary:
       'We are your one-stop IT partner for business and home, handling network design and management, firewalls, telephony and audio/visual with equipment from Ubiquiti, Cisco, Netgear and Meraki.',
     groups: [

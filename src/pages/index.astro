@@ -41,12 +41,49 @@ const description =
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'LocalBusiness',
+  '@id': 'https://jnesectech.com/#business',
   name: company.name,
   url: 'https://jnesectech.com/',
+  logo: 'https://jnesectech.com/logo.png',
+  image: ogImage,
+  description,
   telephone: company.phoneIntl,
   email: company.email,
   foundingDate: String(company.founded),
-  areaServed: 'Louisville Metro and Kentuckiana',
+  // City and state only: the street address is intentionally not published.
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Louisville',
+    addressRegion: 'KY',
+    addressCountry: 'US',
+  },
+  areaServed: [
+    { '@type': 'City', name: 'Louisville, KY' },
+    { '@type': 'AdministrativeArea', name: 'Jefferson County, KY' },
+    { '@type': 'AdministrativeArea', name: 'Oldham County, KY' },
+    { '@type': 'AdministrativeArea', name: 'Bullitt County, KY' },
+    { '@type': 'AdministrativeArea', name: 'Shelby County, KY' },
+    { '@type': 'AdministrativeArea', name: 'Clark County, IN' },
+    { '@type': 'AdministrativeArea', name: 'Floyd County, IN' },
+  ],
+  knowsAbout: [
+    'Security systems',
+    'Video surveillance',
+    'Access control',
+    'Video monitoring',
+    'Alarm monitoring',
+    'Business IT networks',
+    'Smart home automation',
+    'Audio/visual installation',
+  ],
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'Security and technology services',
+    itemListElement: services.map((s) => ({
+      '@type': 'Offer',
+      itemOffered: { '@type': 'Service', name: s.title, description: s.summary },
+    })),
+  },
   sameAs: [company.facebook],
 };
 ---
@@ -198,7 +235,7 @@ const jsonLd = {
             {services.map((s, i) => (
               <article class="service" id={s.id}>
                 <div class="service-media">
-                  <Image src={photo(s.image)} alt="" widths={[480, 800]} sizes="(min-width: 900px) 40vw, 100vw" />
+                  <Image src={photo(s.image)} alt={s.alt} widths={[480, 800]} sizes="(min-width: 900px) 40vw, 100vw" />
                   <span class="service-num">0{i + 1}</span>
                 </div>
                 <div class="service-body">
@@ -281,7 +318,7 @@ const jsonLd = {
       <section class="section about" id="about">
         <div class="wrap about-grid">
           <div class="about-media">
-            <Image src={aboutImg} alt="" widths={[480, 667]} sizes="(min-width: 900px) 35vw, 100vw" />
+            <Image src={aboutImg} alt="Commercial security cameras on a pole overlooking city buildings" widths={[480, 667]} sizes="(min-width: 900px) 35vw, 100vw" />
           </div>
           <div class="about-copy">
             <p class="eyebrow dark">Our story</p>
