@@ -107,7 +107,6 @@ export const services: Service[] = [
         heading: 'For your home',
         items: [
           'Know who is at the door before you answer',
-          'Alerts for package theft and prowlers',
           'Check on kids, pets and older relatives',
           'Footage police and insurers can use',
         ],
