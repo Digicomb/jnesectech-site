@@ -11,6 +11,8 @@ export const company = {
   bookingUrl:
     'https://book.servicem8.com/request_service_booking?strVendorUUID=16c848a4-987b-40eb-9603-1c052e423efb',
   founded: 2010,
+  // Louisville Metro Police Department alarm company license
+  alarmLicense: 'LMPD LIC#789',
 };
 
 export type Service = {
@@ -109,7 +111,7 @@ export const services: Service[] = [
       {
         heading: 'Why choose our systems',
         items: [
-          'Over 25 years of combined experience serving Kentuckiana',
+          'Over 25 years of combined experience serving Kentucky, Indiana and Ohio',
           'FM-approved, UL-listed equipment from major manufacturers',
           'Interactive, Z-Wave and home automation technology',
           'Cellular backup, so a cut phone line does not interrupt service',

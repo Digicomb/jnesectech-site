@@ -36,7 +36,7 @@ const ogImage = new URL(asset('/og-image.jpg'), Astro.site).href;
 const years = new Date().getFullYear() - company.founded;
 const title = 'JNE Security and Technology | Security & IT in Louisville, KY';
 const description =
-  'Security systems, surveillance, access control, video monitoring and IT networks for businesses and homes in Louisville and across Kentuckiana since 2010.';
+  'Security systems, surveillance, access control, video monitoring and IT networks for businesses and homes across Kentucky, Indiana and Ohio. Based in Louisville since 2010.';
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -179,7 +179,7 @@ const jsonLd = {
       <!-- TRUST STRIP -->
       <section class="trust">
         <div class="wrap trust-inner">
-          <div class="stat"><strong>{years}+</strong><span>years serving Kentuckiana</span></div>
+          <div class="stat"><strong>{years}+</strong><span>years serving KY, IN &amp; OH</span></div>
           <div class="stat"><strong>25+</strong><span>years of combined experience</span></div>
           <div class="stat"><strong>24/7</strong><span>monitored protection</span></div>
           <div class="badges">
@@ -279,7 +279,7 @@ const jsonLd = {
             <p>
               You want to secure your family, business, home, data and possessions in every way
               possible. We bring advanced mobile and web technology to every system we install across
-              the Louisville metro area.
+              Kentucky, Indiana and Ohio.
             </p>
           </div>
           <div class="reason-grid">
@@ -331,7 +331,7 @@ const jsonLd = {
               faith, they shape every part of how the business is run.
             </p>
             <p>
-              Today, JNE is Kentuckiana's local go-to security and IT specialist: a team that keeps
+              Today, JNE is a Louisville-based security and IT specialist serving Kentucky, Indiana and Ohio: a team that keeps
               evolving to meet both the market's demands and the unique needs of your business.
             </p>
             <blockquote>
@@ -425,7 +425,7 @@ const jsonLd = {
       <div class="wrap footer-inner">
         <div>
           <img src={logoFooter.src} alt="JNE Security and Technology" width="240" height="76" class="footer-logo" />
-          <p>Security and IT for businesses and homes across Kentuckiana since {company.founded}.</p>
+          <p>Security and IT for businesses and homes across Kentucky, Indiana and Ohio. Based in Louisville since {company.founded}.</p>
         </div>
         <div>
           <h3>Services</h3>
@@ -443,7 +443,8 @@ const jsonLd = {
         </div>
       </div>
       <div class="wrap copyright">
-        © {new Date().getFullYear()} {company.name}. All rights reserved. ·
+        © {new Date().getFullYear()} {company.name}. All rights reserved.{' · '}
+        <span title="Louisville Metro Police Department alarm company license">{company.alarmLicense}</span>{' · '}
         <a href={asset('/privacy-policy/')}>Privacy policy</a>
       </div>
     </footer>
