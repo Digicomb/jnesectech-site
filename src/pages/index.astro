@@ -36,7 +36,7 @@ const ogImage = new URL(asset('/og-image.jpg'), Astro.site).href;
 const years = new Date().getFullYear() - company.founded;
 const title = 'JNE Security and Technology | Security & IT in Louisville, KY';
 const description =
-  'Security systems, surveillance, access control, video monitoring and IT networks for businesses and homes across Kentucky, Indiana and Ohio. Based in Louisville since 2010.';
+  'Security systems, surveillance, access control, video monitoring and IT networks for homes and businesses across Kentucky, Indiana and Ohio. Based in Louisville since 2010.';
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -159,19 +159,19 @@ const jsonLd = {
       <section class="hero" id="top">
         <Image src={heroImg} alt="" class="hero-bg" widths={[800, 1280, 1920]} sizes="100vw" loading="eager" fetchpriority="high" />
         <div class="wrap hero-content">
-          <p class="eyebrow">Louisville's local security &amp; IT company</p>
+          <p class="eyebrow">Home &amp; business security and IT, based in Louisville</p>
           <h1>Protection for the people and places that matter most.</h1>
           <p class="lede">
-            We deliver security systems and IT services that help Louisville business owners and
-            residents feel safer, save money and enjoy real peace of mind. Louisville has trusted us
-            since {company.founded}.
+            We deliver security systems and IT services that help families and business owners
+            feel safer, save money and enjoy real peace of mind. Homeowners and businesses have trusted
+            us since {company.founded}.
           </p>
           <div class="cta-row">
             <a class="btn btn-primary" href="#contact">Request a quote</a>
             <a class="btn btn-ghost" href={company.phoneHref}>Call {company.phone}</a>
           </div>
           <ul class="hero-tags" aria-label="What we do">
-            <li>Security</li><li>Surveillance</li><li>Access Control</li><li>Video Monitoring</li><li>Technology &amp; Networks</li>
+            <li>Home Security</li><li>Business Security</li><li>Cameras</li><li>Access Control</li><li>Smart Home</li><li>IT &amp; Networks</li>
           </ul>
         </div>
       </section>
@@ -195,7 +195,7 @@ const jsonLd = {
         <div class="wrap intro-grid">
           <div>
             <p class="eyebrow dark">Delivering protection and productivity</p>
-            <h2>Two services every business and home needs: security and IT.</h2>
+            <h2>Two services every home and business needs: security and IT.</h2>
           </div>
           <div class="intro-copy">
             <p>
@@ -203,14 +203,30 @@ const jsonLd = {
               innovative security and IT solutions, delivered with integrity, transparency and
               industry best practices and backed by long-term relationships with every client.
             </p>
-            <ul class="checks two-col">
-              <li>Security, surveillance &amp; access control</li>
-              <li>IT support &amp; maintenance</li>
-              <li>Network creation &amp; management</li>
-              <li>Telephony</li>
-              <li>Residential smart home &amp; A/V</li>
+          </div>
+        </div>
+        <div class="wrap audience-grid">
+          <div class="audience-card">
+            <h3>For your home</h3>
+            <ul class="checks">
+              <li>Monitored burglar, fire &amp; CO alarms</li>
+              <li>Video doorbells &amp; security cameras</li>
+              <li>Smart locks &amp; garage door control</li>
+              <li>Whole-home Wi-Fi</li>
+              <li>Home theater &amp; whole-home audio</li>
+            </ul>
+            <a class="audience-link" href="#services">See home services</a>
+          </div>
+          <div class="audience-card">
+            <h3>For your business</h3>
+            <ul class="checks">
+              <li>Intrusion, fire &amp; life-safety systems</li>
+              <li>Surveillance &amp; video monitoring</li>
+              <li>Access control for every door</li>
+              <li>Networks, IT support &amp; phones</li>
               <li>Commercial audio/visual</li>
             </ul>
+            <a class="audience-link" href="#services">See business services</a>
           </div>
         </div>
       </section>
@@ -223,7 +239,8 @@ const jsonLd = {
             <h2>Second-to-none service for your home and business.</h2>
             <p>
               We combine cutting-edge technology, vigilant monitoring and a commitment to your safety.
-              For many organizations, we are also more cost-effective than an internal IT department.
+              Homeowners get one local company for alarms, cameras, smart home and Wi-Fi. For many
+              businesses, we are also more cost-effective than an internal IT department.
             </p>
           </div>
 
@@ -257,7 +274,7 @@ const jsonLd = {
           </div>
 
           <div class="smart">
-            <h3>Automation, smart home &amp; audio/visual</h3>
+            <h3>Smart home, home theater &amp; audio/visual</h3>
             <div class="smart-grid">
               {smartHome.map((c) => (
                 <div class="smart-card">
@@ -332,7 +349,7 @@ const jsonLd = {
             </p>
             <p>
               Today, JNE is a Louisville-based security and IT specialist serving Kentucky, Indiana and Ohio: a team that keeps
-              evolving to meet both the market's demands and the unique needs of your business.
+              evolving to meet both the market's demands and the unique needs of your home or business.
             </p>
             <blockquote>
               Our mission is to safeguard our clients' assets and ensure their peace of mind through

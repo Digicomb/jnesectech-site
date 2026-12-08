@@ -2,8 +2,8 @@
 // If you rename or add one, update the matching check constraint in
 // supabase/migrations (jne_contact_customer_type_valid / jne_contact_service_valid) too.
 export const customerTypes = [
-  { value: 'Business', label: 'A business' },
   { value: 'Home', label: 'My home' },
+  { value: 'Business', label: 'A business' },
 ];
 
 export const serviceOptions = [
