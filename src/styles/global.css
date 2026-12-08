@@ -209,7 +209,10 @@ details[open] summary::after { transform: rotate(45deg); }
 .smart { margin-top: 4rem; }
 .audience-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; margin-top: 2.6rem; }
 .audience-card { background: var(--lav-soft); border-radius: var(--radius); padding: 1.8rem; border-top: 4px solid var(--navy); }
-.audience-card h3 { margin-top: 0; }
+.audience-card h3 { margin-top: 0.3rem; }
+.audience-card .eyebrow { margin: 0; }
+.audience-card { transition: box-shadow 0.3s, border-color 0.3s; }
+.audience-card:target { border-top-color: var(--teal); box-shadow: 0 0 0 3px var(--teal); }
 .audience-link { display: inline-block; margin-top: 1rem; font-weight: 600; }
 .audience-link::after { content: ' →'; }
 .smart-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-top: 1.4rem; }
