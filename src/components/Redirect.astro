@@ -1,6 +1,8 @@
 ---
 // Redirect stub for a page from the old WordPress site, so indexed links and
 // bookmarks land on the matching section of the one-page site.
+// No noindex here: Google treats the instant refresh as a permanent redirect, and a
+// noindex would stop it passing the old page's ranking to the home page.
 interface Props {
   section: string; // id on the home page, or '' for the top
 }
@@ -24,7 +26,6 @@ const anchors = {
   <head>
     <meta charset="utf-8" />
     <title>JNE Security and Technology</title>
-    <meta name="robots" content="noindex" />
     <link rel="canonical" href={canonical} />
     <meta http-equiv="refresh" content={`0; url=${target}`} />
     <script is:inline define:vars={{ target, home, anchors }}>
